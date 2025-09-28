@@ -3,11 +3,9 @@
 using namespace std ; 
 // function where n is parrameter 
 int sum(int n){
-    int sum = 0 ;
-    for (int i =1 ; i<= n ; i++){
-        sum =sum +i;
-    }
-    return sum ;
+  if( n%2==0)
+  
+    return n ;
 }
 //main program 
 int main() {
